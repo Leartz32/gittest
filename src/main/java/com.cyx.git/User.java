@@ -2,4 +2,11 @@ package com.cyx.git;
 
 public class User {
     private String username;
+
+    public static void main(String[] args) {
+        System.out.println("dadw");
+        System.out.println("dadw");
+        System.out.println("dadw");
+        System.out.println("dadw");
+    }
 }
